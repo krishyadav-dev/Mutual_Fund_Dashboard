@@ -1,0 +1,37 @@
+# ==========================================
+# MUTUAL FUND DASHBOARD — DOCKER COMPOSE
+# ==========================================
+# Run from the project root:
+#   docker compose -f docker/docker-compose.yml up -d --build    start the dashboard at http://localhost:8000
+#   docker compose -f docker/docker-compose.yml run --rm pipeline run the ETL pipeline once
+#   docker compose -f docker/docker-compose.yml down             stop everything
+# (or `cd docker` first and drop the -f flag)
+#
+# Paths below are relative to this file, so ".." is the project root.
+# data/ and logs/ are mounted from the project root, so the CSVs and
+# log files the pipeline writes stay on your machine.
+
+name: mutual-fund-dashboard
+
+services:
+  dashboard:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: mutual-fund-dashboard
+    container_name: mf-dashboard
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../data:/app/data
+      - ../logs:/app/logs
+    restart: unless-stopped
+
+  pipeline:
+    image: mutual-fund-dashboard
+    command: ["python", "run_pipeline.py"]
+    volumes:
+      - ../data:/app/data
+      - ../logs:/app/logs
+    # Not started by `up`; run it on demand
+    profiles: ["pipeline"]

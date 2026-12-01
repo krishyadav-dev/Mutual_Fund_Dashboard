@@ -1,0 +1,45 @@
+# Keep the image small: only code, requirements and dashboard data go in.
+# Docker uses this file automatically for docker/Dockerfile. Paths are
+# relative to the build context (the project root), not this folder.
+
+# Version control, CI and hosting config
+.git
+.gitignore
+.gitattributes
+.github
+.vercelignore
+
+# Docker files themselves
+docker
+
+# Editors and OS files
+.idea
+.vscode
+Thumbs.db
+desktop.ini
+
+# Python caches and virtual environments
+__pycache__
+**/__pycache__
+*.py[cod]
+.venv
+venv
+env
+.ipynb_checkpoints
+
+# Not needed to serve the dashboard or run the pipeline
+*.ipynb
+*.pbip
+*.SemanticModel
+*.Report
+schedule_task.ps1
+run_pipeline.bat
+api
+vercel.json
+clean copy.py
+
+# Generated at runtime
+data/raw
+logs
+*.log
+last_run_status.txt

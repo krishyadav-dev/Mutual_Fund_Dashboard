@@ -1,6 +1,7 @@
 # Mutual Fund Dashboard
 
 [![Daily Mutual Fund Data Sync](https://github.com/krishyadav-dev/Mutual_Fund_Dashboard/actions/workflows/sync_data.yml/badge.svg)](https://github.com/krishyadav-dev/Mutual_Fund_Dashboard/actions/workflows/sync_data.yml)
+[![Docker Build](https://github.com/krishyadav-dev/Mutual_Fund_Dashboard/actions/workflows/docker-build.yml/badge.svg)](https://github.com/krishyadav-dev/Mutual_Fund_Dashboard/actions/workflows/docker-build.yml)
 [![Live on Vercel](https://img.shields.io/badge/live-vercel-black?logo=vercel)](https://mutual-fund-dashboard-release.vercel.app)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)
 ![Funds tracked](https://img.shields.io/badge/funds%20tracked-48-brightgreen)
@@ -120,7 +121,14 @@ Mutual_Fund_Dashboard/
 ├── api/run-pipeline.js    # Vercel function behind the Sync Data button
 ├── vercel.json            # Vercel routing
 │
-├── .github/workflows/     # Daily data sync workflow
+├── .vercelignore          # Keeps docker/ out of Vercel deployments
+│
+├── docker/
+│   ├── Dockerfile               # Container image (dashboard or pipeline)
+│   ├── Dockerfile.dockerignore  # Files kept out of the image
+│   └── docker-compose.yml       # dashboard + on-demand pipeline services
+│
+├── .github/workflows/     # Daily data sync + Docker build workflows
 ├── Mutual Fund Dashboard.pbip  # Power BI project
 ├── schedule_task.ps1      # Optional Windows Task Scheduler setup
 │
@@ -171,6 +179,38 @@ By default, if a stage fails (e.g. due to a network timeout during ingestion), t
 ```bash
 python run_pipeline.py --no-retry
 ```
+
+---
+
+## Run with Docker
+
+The project ships as one Docker image that can either serve the dashboard or run the ETL pipeline. You only need [Docker](https://docs.docker.com/get-docker/) installed; no local Python setup is required. All Docker files live in `docker/`; run these commands from the project root.
+
+```bash
+# Build the image and start the dashboard at http://localhost:8000
+docker compose -f docker/docker-compose.yml up -d --build
+
+# Run the full pipeline once (collect -> clean -> calculate)
+docker compose -f docker/docker-compose.yml run --rm pipeline
+
+# Run only the preflight checks, or a single stage
+docker compose -f docker/docker-compose.yml run --rm pipeline python run_pipeline.py --dry-run
+docker compose -f docker/docker-compose.yml run --rm pipeline python run_pipeline.py --stage clean
+
+# Follow the dashboard logs, then stop everything
+docker compose -f docker/docker-compose.yml logs -f dashboard
+docker compose -f docker/docker-compose.yml down
+```
+
+Or `cd docker` first and drop the `-f docker/docker-compose.yml` part. Without Compose: `docker build -f docker/Dockerfile -t mutual-fund-dashboard .` from the project root.
+
+- **`docker/Dockerfile`**: a `python:3.13-slim` image built from the project root. Dependencies are installed in their own layer, so rebuilds after code changes are fast. A health check confirms the dashboard answers on port 8000.
+- **`docker/Dockerfile.dockerignore`**: keeps Git, CI, IDE, Power BI, notebook, Vercel and runtime files out of the image. Docker picks it up automatically for this Dockerfile.
+- **`docker/docker-compose.yml`**: the `dashboard` service serves the site; the `pipeline` service runs `run_pipeline.py` on demand and is not started by `up`. Both mount the project's `data/` and `logs/` folders, so the CSVs and log files the pipeline writes stay on your machine.
+- **Sync Data button**: inside the container, the button runs the pipeline in the same container, just as `run_dashboard.py` does locally.
+- **CI** (`.github/workflows/docker-build.yml`): every push and pull request to `main` builds the image, checks the dashboard serves its page and data, and runs the pipeline's preflight checks.
+
+Docker is for running the project locally or on a server. The live site is still deployed on Vercel as described above. The Dockerfile sits in `docker/` rather than the project root, and `.vercelignore` excludes that folder, because Vercel deploys a root Dockerfile as a container when it detects no framework.
 
 ---
 
