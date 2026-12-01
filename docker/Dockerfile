@@ -5,9 +5,16 @@
 #   - default: serve the dashboard on port 8000 (run_dashboard.py)
 #   - override the command to run the ETL pipeline (run_pipeline.py)
 #
-# Build:  docker build -t mutual-fund-dashboard .
+# This file lives in docker/ so hosting platforms that auto-detect a root
+# Dockerfile (such as Vercel) keep deploying the static site. The build
+# context is still the project root. Run these from the project root:
+#
+# Build:  docker build -f docker/Dockerfile -t mutual-fund-dashboard .
 # Serve:  docker run --rm -p 8000:8000 mutual-fund-dashboard
 # ETL:    docker run --rm mutual-fund-dashboard python run_pipeline.py
+#
+# Files kept out of the image are listed in docker/Dockerfile.dockerignore
+# (Docker reads it automatically when it builds this Dockerfile).
 
 # Same Python minor version as the daily GitHub Actions sync
 FROM python:3.13-slim

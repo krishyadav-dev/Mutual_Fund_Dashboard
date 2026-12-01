@@ -26,7 +26,8 @@ jobs:
       - name: Build Image
         uses: docker/build-push-action@v6
         with:
-          context: .
+          context: .                 # project root; the Dockerfile lives in docker/
+          file: docker/Dockerfile
           load: true            # keep the image locally for the tests below
           push: false
           tags: mutual-fund-dashboard:ci

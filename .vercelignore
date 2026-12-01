@@ -1,0 +1,5 @@
+# Files Vercel never needs for the static site and api/ function.
+# The Docker files are for running the project locally or on a server;
+# keeping them out of Vercel's view means it never tries to deploy
+# the site as a container.
+docker/

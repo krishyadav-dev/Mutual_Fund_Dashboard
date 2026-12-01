@@ -1,15 +1,16 @@
-# Keep the image small: only code, requirements and dashboard data go in
+# Keep the image small: only code, requirements and dashboard data go in.
+# Docker uses this file automatically for docker/Dockerfile. Paths are
+# relative to the build context (the project root), not this folder.
 
-# Version control and CI
+# Version control, CI and hosting config
 .git
 .gitignore
 .gitattributes
 .github
+.vercelignore
 
 # Docker files themselves
-Dockerfile
-docker-compose.yml
-.dockerignore
+docker
 
 # Editors and OS files
 .idea
@@ -19,6 +20,7 @@ desktop.ini
 
 # Python caches and virtual environments
 __pycache__
+**/__pycache__
 *.py[cod]
 .venv
 venv
