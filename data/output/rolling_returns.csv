@@ -1,9 +1,4 @@
 date,scheme_code,fund_name,rolling_1y_return_pct
-2020-11-20,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,16.96
-2020-11-27,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,18.15
-2020-12-04,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,19.97
-2020-12-11,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,21.52
-2020-12-18,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,22.68
 2020-12-24,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,21.83
 2021-01-01,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,23.62
 2021-01-08,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,29.43
@@ -312,11 +307,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,-5.86
 2026-11-06,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,1.08
 2026-11-13,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,4.17
-2020-11-20,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-6.12
-2020-11-27,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-5.48
-2020-12-04,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-2.39
-2020-12-11,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,1.7
-2020-12-18,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,1.49
+2026-11-20,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,4.9
+2026-11-27,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,3.83
+2026-12-04,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,4.27
+2026-12-11,118275,CANARA ROBECO FLEXICAP FUND - DIRECT PLAN - GROWTH OPTION,6.36
 2020-12-24,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-0.02
 2021-01-01,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,1.41
 2021-01-08,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,6.96
@@ -625,11 +619,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-7.77
 2026-11-06,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,-2.26
 2026-11-13,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,1.05
-2020-11-20,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,14.85
-2020-11-27,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,18.8
-2020-12-04,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,19.74
-2020-12-11,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,23.14
-2020-12-18,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,25.42
+2026-11-20,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,0.94
+2026-11-27,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,0.71
+2026-12-04,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,1.4
+2026-12-11,118650,Nippon India Multi Cap Fund - Direct Plan - Growth,3.07
 2020-12-24,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,23.19
 2021-01-01,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,24.19
 2021-01-08,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,32.2
@@ -938,11 +931,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,-1.15
 2026-11-06,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,3.2
 2026-11-13,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,6.74
-2020-11-20,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,8.22
-2020-11-27,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,8.26
-2020-12-04,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,10.57
-2020-12-11,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,13.74
-2020-12-18,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,14.72
+2026-11-20,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,5.6
+2026-11-27,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,4.91
+2026-12-04,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,5.8
+2026-12-11,118668,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,7.75
 2020-12-24,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,12.58
 2021-01-01,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,14.94
 2021-01-08,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,20.21
@@ -1251,11 +1243,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,-10.07
 2026-11-06,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,-2.36
 2026-11-13,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,-0.49
-2020-11-20,118778,Nippon India Small Cap Fund - Direct Plan Growth,18.87
-2020-11-27,118778,Nippon India Small Cap Fund - Direct Plan Growth,23.25
-2020-12-04,118778,Nippon India Small Cap Fund - Direct Plan Growth,26.35
-2020-12-11,118778,Nippon India Small Cap Fund - Direct Plan Growth,29.94
-2020-12-18,118778,Nippon India Small Cap Fund - Direct Plan Growth,31.84
+2026-11-20,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,0.6
+2026-11-27,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,-0.81
+2026-12-04,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,-1.04
+2026-12-11,118741,Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth,0.66
 2020-12-24,118778,Nippon India Small Cap Fund - Direct Plan Growth,30.18
 2021-01-01,118778,Nippon India Small Cap Fund - Direct Plan Growth,31.88
 2021-01-08,118778,Nippon India Small Cap Fund - Direct Plan Growth,36.99
@@ -1564,11 +1555,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118778,Nippon India Small Cap Fund - Direct Plan Growth,0.45
 2026-11-06,118778,Nippon India Small Cap Fund - Direct Plan Growth,3.07
 2026-11-13,118778,Nippon India Small Cap Fund - Direct Plan Growth,7.57
-2020-11-20,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,8.73
-2020-11-27,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,8.41
-2020-12-04,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,10.75
-2020-12-11,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,14.1
-2020-12-18,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,14.35
+2026-11-20,118778,Nippon India Small Cap Fund - Direct Plan Growth,6.6
+2026-11-27,118778,Nippon India Small Cap Fund - Direct Plan Growth,6.49
+2026-12-04,118778,Nippon India Small Cap Fund - Direct Plan Growth,8.1
+2026-12-11,118778,Nippon India Small Cap Fund - Direct Plan Growth,10.3
 2020-12-24,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,13.01
 2021-01-01,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,14.86
 2021-01-08,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,20.44
@@ -1877,11 +1867,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,-7.58
 2026-11-06,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,-0.1
 2026-11-13,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,2.1
-2020-11-20,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,16.96
-2020-11-27,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,18.46
-2020-12-04,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,20.48
-2020-12-11,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,23.17
-2020-12-18,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,23.63
+2026-11-20,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,3.06
+2026-11-27,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,1.52
+2026-12-04,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,1.8
+2026-12-11,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,3.12
 2020-12-24,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,22.14
 2021-01-01,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,24.25
 2021-01-08,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,30.21
@@ -2190,11 +2179,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,-5.15
 2026-11-06,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,0.27
 2026-11-13,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,3.4
-2020-11-20,118950,HDFC Focused Fund - Direct Plan - Growth,-5.19
-2020-11-27,118950,HDFC Focused Fund - Direct Plan - Growth,-4.1
-2020-12-04,118950,HDFC Focused Fund - Direct Plan - Growth,-0.74
-2020-12-11,118950,HDFC Focused Fund - Direct Plan - Growth,3.41
-2020-12-18,118950,HDFC Focused Fund - Direct Plan - Growth,5.79
+2026-11-20,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,3.21
+2026-11-27,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,3.33
+2026-12-04,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,3.63
+2026-12-11,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,5.25
 2020-12-24,118950,HDFC Focused Fund - Direct Plan - Growth,3.8
 2021-01-01,118950,HDFC Focused Fund - Direct Plan - Growth,5.45
 2021-01-08,118950,HDFC Focused Fund - Direct Plan - Growth,10.71
@@ -2503,11 +2491,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118950,HDFC Focused Fund - Direct Plan - Growth,-4.94
 2026-11-06,118950,HDFC Focused Fund - Direct Plan - Growth,1.64
 2026-11-13,118950,HDFC Focused Fund - Direct Plan - Growth,4.65
-2020-11-20,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,-2.91
-2020-11-27,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,-2.08
-2020-12-04,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,2.69
-2020-12-11,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,7.86
-2020-12-18,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,7.68
+2026-11-20,118950,HDFC Focused Fund - Direct Plan - Growth,6.78
+2026-11-27,118950,HDFC Focused Fund - Direct Plan - Growth,4.47
+2026-12-04,118950,HDFC Focused Fund - Direct Plan - Growth,5.45
+2026-12-11,118950,HDFC Focused Fund - Direct Plan - Growth,7.35
 2020-12-24,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,5.47
 2021-01-01,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,7.51
 2021-01-08,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,13.22
@@ -2816,11 +2803,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,-3.87
 2026-11-06,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,2.49
 2026-11-13,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,5.28
-2020-11-20,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,-0.11
-2020-11-27,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,0.7
-2020-12-04,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,4.76
-2020-12-11,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,9.67
-2020-12-18,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,9.66
+2026-11-20,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,7.19
+2026-11-27,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,5.6
+2026-12-04,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,6.77
+2026-12-11,118955,HDFC Flexi Cap Fund - Direct Plan - Growth,8.84
 2020-12-24,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,7.22
 2021-01-01,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,8.77
 2021-01-08,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,13.36
@@ -3129,11 +3115,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,-4.84
 2026-11-06,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,0.14
 2026-11-13,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,1.67
-2020-11-27,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,12.07
-2020-12-04,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,11.93
-2020-12-11,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,11.66
-2020-12-18,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,12.34
-2020-12-24,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,12.72
+2026-11-20,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,2.21
+2026-11-27,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,1.16
+2026-12-04,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,1.57
+2026-12-11,118968,HDFC Balanced Advantage Fund - Direct Plan - Growth,3.03
 2021-01-01,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,12.36
 2021-01-08,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,12.45
 2021-01-15,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,11.84
@@ -3441,11 +3426,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,2.86
 2026-11-06,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.85
 2026-11-13,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.78
-2020-11-20,118989,HDFC Mid Cap Fund - Direct Plan - Growth,14.45
-2020-11-27,118989,HDFC Mid Cap Fund - Direct Plan - Growth,18.7
-2020-12-04,118989,HDFC Mid Cap Fund - Direct Plan - Growth,20.77
-2020-12-11,118989,HDFC Mid Cap Fund - Direct Plan - Growth,23.19
-2020-12-18,118989,HDFC Mid Cap Fund - Direct Plan - Growth,24.27
+2026-11-20,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.71
+2026-11-27,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.46
+2026-12-04,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.36
+2026-12-11,118987,HDFC Corporate Bond Fund - Direct Plan - Growth,3.37
 2020-12-24,118989,HDFC Mid Cap Fund - Direct Plan - Growth,23.0
 2021-01-01,118989,HDFC Mid Cap Fund - Direct Plan - Growth,23.91
 2021-01-08,118989,HDFC Mid Cap Fund - Direct Plan - Growth,29.38
@@ -3754,11 +3738,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,118989,HDFC Mid Cap Fund - Direct Plan - Growth,-2.01
 2026-11-06,118989,HDFC Mid Cap Fund - Direct Plan - Growth,1.56
 2026-11-13,118989,HDFC Mid Cap Fund - Direct Plan - Growth,3.86
-2020-11-27,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.58
-2020-12-04,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.45
-2020-12-11,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.21
-2020-12-18,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.59
-2020-12-24,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.83
+2026-11-20,118989,HDFC Mid Cap Fund - Direct Plan - Growth,3.64
+2026-11-27,118989,HDFC Mid Cap Fund - Direct Plan - Growth,2.9
+2026-12-04,118989,HDFC Mid Cap Fund - Direct Plan - Growth,2.36
+2026-12-11,118989,HDFC Mid Cap Fund - Direct Plan - Growth,4.08
 2021-01-01,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.63
 2021-01-08,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.69
 2021-01-15,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,11.12
@@ -4066,11 +4049,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.53
 2026-11-06,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,5.09
 2026-11-13,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.95
-2020-11-20,119063,HDFC Nifty 50 Index Fund - Direct Plan,8.08
-2020-11-27,119063,HDFC Nifty 50 Index Fund - Direct Plan,8.13
-2020-12-04,119063,HDFC Nifty 50 Index Fund - Direct Plan,10.45
-2020-12-11,119063,HDFC Nifty 50 Index Fund - Direct Plan,13.61
-2020-12-18,119063,HDFC Nifty 50 Index Fund - Direct Plan,14.59
+2026-11-20,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.87
+2026-11-27,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.67
+2026-12-04,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.57
+2026-12-11,119016,HDFC Short Term Debt Fund - Growth Option - Direct Plan,4.54
 2020-12-24,119063,HDFC Nifty 50 Index Fund - Direct Plan,12.46
 2021-01-01,119063,HDFC Nifty 50 Index Fund - Direct Plan,14.81
 2021-01-08,119063,HDFC Nifty 50 Index Fund - Direct Plan,20.07
@@ -4379,11 +4361,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,119063,HDFC Nifty 50 Index Fund - Direct Plan,-10.23
 2026-11-06,119063,HDFC Nifty 50 Index Fund - Direct Plan,-2.53
 2026-11-13,119063,HDFC Nifty 50 Index Fund - Direct Plan,-0.66
-2020-11-20,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,9.06
-2020-11-27,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,8.78
-2020-12-04,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,11.12
-2020-12-11,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,14.52
-2020-12-18,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,15.4
+2026-11-20,119063,HDFC Nifty 50 Index Fund - Direct Plan,0.43
+2026-11-27,119063,HDFC Nifty 50 Index Fund - Direct Plan,-0.99
+2026-12-04,119063,HDFC Nifty 50 Index Fund - Direct Plan,-1.21
+2026-12-11,119063,HDFC Nifty 50 Index Fund - Direct Plan,0.49
 2020-12-24,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,13.38
 2021-01-01,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,15.92
 2021-01-08,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,20.7
@@ -4692,11 +4673,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,-11.25
 2026-11-06,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,-3.3
 2026-11-13,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,-1.34
-2020-09-13,119091,HDFC Liquid Fund - Direct Plan - Growth,3.84
-2020-09-20,119091,HDFC Liquid Fund - Direct Plan - Growth,3.8
-2020-09-27,119091,HDFC Liquid Fund - Direct Plan - Growth,3.75
-2020-10-04,119091,HDFC Liquid Fund - Direct Plan - Growth,3.75
-2020-10-11,119091,HDFC Liquid Fund - Direct Plan - Growth,3.72
+2026-11-20,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,0.03
+2026-11-27,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,-1.48
+2026-12-04,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,-1.43
+2026-12-11,119065,HDFC BSE Sensex Index Fund - Direct Plan - Growth,0.11
 2020-10-18,119091,HDFC Liquid Fund - Direct Plan - Growth,3.69
 2020-10-25,119091,HDFC Liquid Fund - Direct Plan - Growth,3.66
 2020-11-01,119091,HDFC Liquid Fund - Direct Plan - Growth,3.61
@@ -5014,12 +4994,11 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-25,119091,HDFC Liquid Fund - Direct Plan - Growth,4.99
 2026-11-01,119091,HDFC Liquid Fund - Direct Plan - Growth,5.01
 2026-11-08,119091,HDFC Liquid Fund - Direct Plan - Growth,5.03
-2026-11-13,119091,HDFC Liquid Fund - Direct Plan - Growth,5.03
-2020-11-20,119598,SBI Large Cap Fund - Direct Plan - Growth,8.94
-2020-11-27,119598,SBI Large Cap Fund - Direct Plan - Growth,9.82
-2020-12-04,119598,SBI Large Cap Fund - Direct Plan - Growth,12.82
-2020-12-11,119598,SBI Large Cap Fund - Direct Plan - Growth,15.56
-2020-12-18,119598,SBI Large Cap Fund - Direct Plan - Growth,16.49
+2026-11-15,119091,HDFC Liquid Fund - Direct Plan - Growth,5.03
+2026-11-22,119091,HDFC Liquid Fund - Direct Plan - Growth,5.01
+2026-11-29,119091,HDFC Liquid Fund - Direct Plan - Growth,5.01
+2026-12-06,119091,HDFC Liquid Fund - Direct Plan - Growth,5.03
+2026-12-13,119091,HDFC Liquid Fund - Direct Plan - Growth,5.06
 2020-12-24,119598,SBI Large Cap Fund - Direct Plan - Growth,14.11
 2021-01-01,119598,SBI Large Cap Fund - Direct Plan - Growth,17.16
 2021-01-08,119598,SBI Large Cap Fund - Direct Plan - Growth,23.44
@@ -5328,11 +5307,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119598,SBI Large Cap Fund - Direct Plan - Growth,-5.75
 2026-11-06,119598,SBI Large Cap Fund - Direct Plan - Growth,1.88
 2026-11-13,119598,SBI Large Cap Fund - Direct Plan - Growth,1.87
-2020-11-20,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,6.91
-2020-11-27,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,8.37
-2020-12-04,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,10.59
-2020-12-11,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,12.76
-2020-12-18,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,14.14
+2026-11-20,119598,SBI Large Cap Fund - Direct Plan - Growth,3.24
+2026-11-27,119598,SBI Large Cap Fund - Direct Plan - Growth,1.67
+2026-12-04,119598,SBI Large Cap Fund - Direct Plan - Growth,3.51
+2026-12-11,119598,SBI Large Cap Fund - Direct Plan - Growth,4.97
 2020-12-24,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,12.55
 2021-01-01,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,13.73
 2021-01-08,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,17.99
@@ -5641,11 +5619,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,-1.49
 2026-11-06,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,4.87
 2026-11-13,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,4.47
-2020-11-27,119707,SBI Gilt Fund - Direct Plan - Growth,12.71
-2020-12-04,119707,SBI Gilt Fund - Direct Plan - Growth,12.8
-2020-12-11,119707,SBI Gilt Fund - Direct Plan - Growth,12.7
-2020-12-18,119707,SBI Gilt Fund - Direct Plan - Growth,13.35
-2020-12-24,119707,SBI Gilt Fund - Direct Plan - Growth,13.83
+2026-11-20,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,5.49
+2026-11-27,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,4.69
+2026-12-04,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,5.3
+2026-12-11,119609,SBI Aggressive Hybrid Fund - Direct Plan - Growth,6.68
 2021-01-01,119707,SBI Gilt Fund - Direct Plan - Growth,12.65
 2021-01-08,119707,SBI Gilt Fund - Direct Plan - Growth,12.33
 2021-01-15,119707,SBI Gilt Fund - Direct Plan - Growth,11.9
@@ -5953,11 +5930,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119707,SBI Gilt Fund - Direct Plan - Growth,2.96
 2026-11-06,119707,SBI Gilt Fund - Direct Plan - Growth,4.08
 2026-11-13,119707,SBI Gilt Fund - Direct Plan - Growth,4.0
-2020-11-20,119721,SBI Large & Midcap Fund - Direct Plan - Growth,6.61
-2020-11-27,119721,SBI Large & Midcap Fund - Direct Plan - Growth,9.74
-2020-12-04,119721,SBI Large & Midcap Fund - Direct Plan - Growth,12.93
-2020-12-11,119721,SBI Large & Midcap Fund - Direct Plan - Growth,15.81
-2020-12-18,119721,SBI Large & Midcap Fund - Direct Plan - Growth,17.21
+2026-11-20,119707,SBI Gilt Fund - Direct Plan - Growth,4.39
+2026-11-27,119707,SBI Gilt Fund - Direct Plan - Growth,4.13
+2026-12-04,119707,SBI Gilt Fund - Direct Plan - Growth,4.13
+2026-12-11,119707,SBI Gilt Fund - Direct Plan - Growth,5.37
 2020-12-24,119721,SBI Large & Midcap Fund - Direct Plan - Growth,15.56
 2021-01-01,119721,SBI Large & Midcap Fund - Direct Plan - Growth,17.71
 2021-01-08,119721,SBI Large & Midcap Fund - Direct Plan - Growth,23.2
@@ -6266,11 +6242,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119721,SBI Large & Midcap Fund - Direct Plan - Growth,-5.8
 2026-11-06,119721,SBI Large & Midcap Fund - Direct Plan - Growth,1.16
 2026-11-13,119721,SBI Large & Midcap Fund - Direct Plan - Growth,0.33
-2020-11-20,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,8.43
-2020-11-27,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,10.2
-2020-12-04,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,13.48
-2020-12-11,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,17.26
-2020-12-18,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,19.25
+2026-11-20,119721,SBI Large & Midcap Fund - Direct Plan - Growth,0.74
+2026-11-27,119721,SBI Large & Midcap Fund - Direct Plan - Growth,0.79
+2026-12-04,119721,SBI Large & Midcap Fund - Direct Plan - Growth,0.48
+2026-12-11,119721,SBI Large & Midcap Fund - Direct Plan - Growth,3.0
 2020-12-24,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,17.62
 2021-01-01,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,19.95
 2021-01-08,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,25.51
@@ -6579,11 +6554,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-8.95
 2026-11-06,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-1.31
 2026-11-13,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-1.44
-2020-11-20,119727,SBI Focused Fund - Direct Plan - Growth,9.01
-2020-11-27,119727,SBI Focused Fund - Direct Plan - Growth,10.57
-2020-12-04,119727,SBI Focused Fund - Direct Plan - Growth,12.68
-2020-12-11,119727,SBI Focused Fund - Direct Plan - Growth,15.09
-2020-12-18,119727,SBI Focused Fund - Direct Plan - Growth,16.81
+2026-11-20,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-0.51
+2026-11-27,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-1.97
+2026-12-04,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,-0.82
+2026-12-11,119723,SBI ELSS Tax Saver Fund - Direct Plan - Growth,0.55
 2020-12-24,119727,SBI Focused Fund - Direct Plan - Growth,14.74
 2021-01-01,119727,SBI Focused Fund - Direct Plan - Growth,16.0
 2021-01-08,119727,SBI Focused Fund - Direct Plan - Growth,20.37
@@ -6892,11 +6866,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119727,SBI Focused Fund - Direct Plan - Growth,3.49
 2026-11-06,119727,SBI Focused Fund - Direct Plan - Growth,11.94
 2026-11-13,119727,SBI Focused Fund - Direct Plan - Growth,12.25
-2020-11-20,119775,Kotak Midcap Fund - Direct Plan - Growth,17.0
-2020-11-27,119775,Kotak Midcap Fund - Direct Plan - Growth,20.99
-2020-12-04,119775,Kotak Midcap Fund - Direct Plan - Growth,21.91
-2020-12-11,119775,Kotak Midcap Fund - Direct Plan - Growth,22.85
-2020-12-18,119775,Kotak Midcap Fund - Direct Plan - Growth,24.89
+2026-11-20,119727,SBI Focused Fund - Direct Plan - Growth,10.52
+2026-11-27,119727,SBI Focused Fund - Direct Plan - Growth,9.15
+2026-12-04,119727,SBI Focused Fund - Direct Plan - Growth,9.1
+2026-12-11,119727,SBI Focused Fund - Direct Plan - Growth,9.53
 2020-12-24,119775,Kotak Midcap Fund - Direct Plan - Growth,23.32
 2021-01-01,119775,Kotak Midcap Fund - Direct Plan - Growth,25.06
 2021-01-08,119775,Kotak Midcap Fund - Direct Plan - Growth,31.43
@@ -7205,11 +7178,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,119775,Kotak Midcap Fund - Direct Plan - Growth,-3.57
 2026-11-06,119775,Kotak Midcap Fund - Direct Plan - Growth,0.26
 2026-11-13,119775,Kotak Midcap Fund - Direct Plan - Growth,4.48
-2020-09-13,119800,SBI Liquid Fund - Direct Plan - Growth,3.86
-2020-09-20,119800,SBI Liquid Fund - Direct Plan - Growth,3.83
-2020-09-27,119800,SBI Liquid Fund - Direct Plan - Growth,3.8
-2020-10-04,119800,SBI Liquid Fund - Direct Plan - Growth,3.8
-2020-10-11,119800,SBI Liquid Fund - Direct Plan - Growth,3.76
+2026-11-20,119775,Kotak Midcap Fund - Direct Plan - Growth,4.08
+2026-11-27,119775,Kotak Midcap Fund - Direct Plan - Growth,3.22
+2026-12-04,119775,Kotak Midcap Fund - Direct Plan - Growth,3.08
+2026-12-11,119775,Kotak Midcap Fund - Direct Plan - Growth,5.47
 2020-10-18,119800,SBI Liquid Fund - Direct Plan - Growth,3.73
 2020-10-25,119800,SBI Liquid Fund - Direct Plan - Growth,3.68
 2020-11-01,119800,SBI Liquid Fund - Direct Plan - Growth,3.63
@@ -7527,12 +7499,11 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-25,119800,SBI Liquid Fund - Direct Plan - Growth,4.78
 2026-11-01,119800,SBI Liquid Fund - Direct Plan - Growth,4.77
 2026-11-08,119800,SBI Liquid Fund - Direct Plan - Growth,4.78
-2026-11-13,119800,SBI Liquid Fund - Direct Plan - Growth,4.8
-2020-11-20,119835,SBI Contra Fund - Direct Plan - Growth,15.96
-2020-11-27,119835,SBI Contra Fund - Direct Plan - Growth,17.3
-2020-12-04,119835,SBI Contra Fund - Direct Plan - Growth,22.93
-2020-12-11,119835,SBI Contra Fund - Direct Plan - Growth,27.84
-2020-12-18,119835,SBI Contra Fund - Direct Plan - Growth,31.31
+2026-11-15,119800,SBI Liquid Fund - Direct Plan - Growth,4.8
+2026-11-22,119800,SBI Liquid Fund - Direct Plan - Growth,4.8
+2026-11-29,119800,SBI Liquid Fund - Direct Plan - Growth,4.82
+2026-12-06,119800,SBI Liquid Fund - Direct Plan - Growth,4.84
+2026-12-13,119800,SBI Liquid Fund - Direct Plan - Growth,4.91
 2020-12-24,119835,SBI Contra Fund - Direct Plan - Growth,29.91
 2021-01-01,119835,SBI Contra Fund - Direct Plan - Growth,31.58
 2021-01-08,119835,SBI Contra Fund - Direct Plan - Growth,36.95
@@ -7841,11 +7812,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,119835,SBI Contra Fund - Direct Plan - Growth,-9.48
 2026-11-06,119835,SBI Contra Fund - Direct Plan - Growth,-2.0
 2026-11-13,119835,SBI Contra Fund - Direct Plan - Growth,-2.16
-2020-11-20,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,7.3
-2020-11-27,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,7.78
-2020-12-04,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,9.71
-2020-12-11,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,12.41
-2020-12-18,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,12.81
+2026-11-20,119835,SBI Contra Fund - Direct Plan - Growth,-1.14
+2026-11-27,119835,SBI Contra Fund - Direct Plan - Growth,-1.54
+2026-12-04,119835,SBI Contra Fund - Direct Plan - Growth,-1.87
+2026-12-11,119835,SBI Contra Fund - Direct Plan - Growth,-0.12
 2020-12-24,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,10.57
 2021-01-01,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,12.85
 2021-01-08,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,18.86
@@ -8154,11 +8124,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,-6.96
 2026-11-06,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,-0.39
 2026-11-13,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,2.33
-2020-11-20,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,0.86
-2020-11-27,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,2.56
-2020-12-04,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,7.4
-2020-12-11,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,11.34
-2020-12-18,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,11.89
+2026-11-20,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,2.81
+2026-11-27,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,1.7
+2026-12-04,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,1.88
+2026-12-11,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,4.52
 2020-12-24,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,9.61
 2021-01-01,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,9.78
 2021-01-08,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,15.27
@@ -8467,11 +8436,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,-4.65
 2026-11-06,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,0.62
 2026-11-13,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,2.35
-2020-11-20,120323,ICICI Prudential Value Fund - Direct Plan - Growth,13.86
-2020-11-27,120323,ICICI Prudential Value Fund - Direct Plan - Growth,14.98
-2020-12-04,120323,ICICI Prudential Value Fund - Direct Plan - Growth,20.06
-2020-12-11,120323,ICICI Prudential Value Fund - Direct Plan - Growth,23.39
-2020-12-18,120323,ICICI Prudential Value Fund - Direct Plan - Growth,24.22
+2026-11-20,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,3.02
+2026-11-27,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,1.87
+2026-12-04,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,1.65
+2026-12-11,120251,ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,2.53
 2020-12-24,120323,ICICI Prudential Value Fund - Direct Plan - Growth,22.63
 2021-01-01,120323,ICICI Prudential Value Fund - Direct Plan - Growth,24.42
 2021-01-08,120323,ICICI Prudential Value Fund - Direct Plan - Growth,30.81
@@ -8780,11 +8748,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-9.41
 2026-11-06,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-3.02
 2026-11-13,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-1.29
-2020-11-20,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,9.11
-2020-11-27,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,9.33
-2020-12-04,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,10.95
-2020-12-11,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,12.81
-2020-12-18,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,12.56
+2026-11-20,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-0.92
+2026-11-27,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-1.8
+2026-12-04,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-2.16
+2026-12-11,120323,ICICI Prudential Value Fund - Direct Plan - Growth,-1.19
 2020-12-24,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,11.46
 2021-01-01,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,12.2
 2021-01-08,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,14.99
@@ -9093,11 +9060,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,0.2
 2026-11-06,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,5.48
 2026-11-13,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,6.72
-2020-11-20,120465,Axis Large Cap Fund - Direct Plan - Growth,13.14
-2020-11-27,120465,Axis Large Cap Fund - Direct Plan - Growth,13.65
-2020-12-04,120465,Axis Large Cap Fund - Direct Plan - Growth,15.51
-2020-12-11,120465,Axis Large Cap Fund - Direct Plan - Growth,18.07
-2020-12-18,120465,Axis Large Cap Fund - Direct Plan - Growth,19.91
+2026-11-20,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,7.12
+2026-11-27,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,6.26
+2026-12-04,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,5.9
+2026-12-11,120377,ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth,6.81
 2020-12-24,120465,Axis Large Cap Fund - Direct Plan - Growth,18.14
 2021-01-01,120465,Axis Large Cap Fund - Direct Plan - Growth,20.57
 2021-01-08,120465,Axis Large Cap Fund - Direct Plan - Growth,25.97
@@ -9406,11 +9372,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120465,Axis Large Cap Fund - Direct Plan - Growth,-6.23
 2026-11-06,120465,Axis Large Cap Fund - Direct Plan - Growth,3.06
 2026-11-13,120465,Axis Large Cap Fund - Direct Plan - Growth,2.92
-2020-11-20,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,13.06
-2020-11-27,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,15.43
-2020-12-04,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,17.16
-2020-12-11,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,19.81
-2020-12-18,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,21.88
+2026-11-20,120465,Axis Large Cap Fund - Direct Plan - Growth,5.0
+2026-11-27,120465,Axis Large Cap Fund - Direct Plan - Growth,4.75
+2026-12-04,120465,Axis Large Cap Fund - Direct Plan - Growth,4.3
+2026-12-11,120465,Axis Large Cap Fund - Direct Plan - Growth,7.2
 2020-12-24,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,18.49
 2021-01-01,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,21.27
 2021-01-08,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,27.6
@@ -9719,11 +9684,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,-4.97
 2026-11-06,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,3.29
 2026-11-13,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,4.08
-2020-11-20,120505,Axis Midcap Fund - Direct Plan - Growth,19.48
-2020-11-27,120505,Axis Midcap Fund - Direct Plan - Growth,23.91
-2020-12-04,120505,Axis Midcap Fund - Direct Plan - Growth,23.71
-2020-12-11,120505,Axis Midcap Fund - Direct Plan - Growth,24.62
-2020-12-18,120505,Axis Midcap Fund - Direct Plan - Growth,26.39
+2026-11-20,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,5.66
+2026-11-27,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,5.95
+2026-12-04,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,6.16
+2026-12-11,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth,9.32
 2020-12-24,120505,Axis Midcap Fund - Direct Plan - Growth,26.26
 2021-01-01,120505,Axis Midcap Fund - Direct Plan - Growth,28.29
 2021-01-08,120505,Axis Midcap Fund - Direct Plan - Growth,35.15
@@ -10032,11 +9996,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120505,Axis Midcap Fund - Direct Plan - Growth,1.13
 2026-11-06,120505,Axis Midcap Fund - Direct Plan - Growth,7.11
 2026-11-13,120505,Axis Midcap Fund - Direct Plan - Growth,7.79
-2020-11-20,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,7.08
-2020-11-27,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,7.02
-2020-12-04,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,10.37
-2020-12-11,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,13.49
-2020-12-18,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,13.78
+2026-11-20,120505,Axis Midcap Fund - Direct Plan - Growth,7.89
+2026-11-27,120505,Axis Midcap Fund - Direct Plan - Growth,9.2
+2026-12-04,120505,Axis Midcap Fund - Direct Plan - Growth,9.84
+2026-12-11,120505,Axis Midcap Fund - Direct Plan - Growth,14.18
 2020-12-24,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,11.79
 2021-01-01,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,13.69
 2021-01-08,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,20.14
@@ -10345,11 +10308,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-9.43
 2026-11-06,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-2.42
 2026-11-13,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-0.68
-2020-11-27,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,13.89
-2020-12-04,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,14.08
-2020-12-11,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,13.83
-2020-12-18,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,14.64
-2020-12-24,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,15.73
+2026-11-20,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,0.22
+2026-11-27,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-1.09
+2026-12-04,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-1.47
+2026-12-11,120586,ICICI Prudential Large Cap Fund - Direct Plan - Growth,-0.21
 2021-01-01,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,13.78
 2021-01-08,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,13.39
 2021-01-15,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,13.23
@@ -10657,11 +10619,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,1.41
 2026-11-06,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,3.67
 2026-11-13,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,3.23
-2020-11-20,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,3.84
-2020-11-27,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,6.01
-2020-12-04,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,10.21
-2020-12-11,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,13.45
-2020-12-18,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,14.39
+2026-11-20,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,3.81
+2026-11-27,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,3.34
+2026-12-04,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,3.27
+2026-12-11,120590,ICICI Prudential Gilt Fund - Direct Plan - Growth,4.32
 2020-12-24,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,12.3
 2021-01-01,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,13.5
 2021-01-08,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,18.84
@@ -10970,11 +10931,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-8.98
 2026-11-06,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-3.28
 2026-11-13,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-0.99
-2020-11-20,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,6.56
-2020-11-27,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,7.25
-2020-12-04,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,10.08
-2020-12-11,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,14.9
-2020-12-18,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,14.8
+2026-11-20,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-3.11
+2026-11-27,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-3.59
+2026-12-04,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-3.76
+2026-12-11,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,-2.25
 2020-12-24,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,12.77
 2021-01-01,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,14.91
 2021-01-08,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,22.94
@@ -11283,11 +11243,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,-2.03
 2026-11-06,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,2.69
 2026-11-13,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,5.6
-2020-11-27,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.12
-2020-12-04,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.06
-2020-12-11,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,10.84
-2020-12-18,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.11
-2020-12-24,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.34
+2026-11-20,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,5.26
+2026-11-27,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,4.8
+2026-12-04,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,6.57
+2026-12-11,120684,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan - Growth,8.06
 2021-01-01,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.03
 2021-01-08,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,11.02
 2021-01-15,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,10.68
@@ -11595,11 +11554,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,4.34
 2026-11-06,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,5.25
 2026-11-13,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,5.0
-2020-11-20,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,8.3
-2020-11-27,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,8.34
-2020-12-04,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,10.66
-2020-12-11,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,13.84
-2020-12-18,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,14.82
+2026-11-20,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,5.06
+2026-11-27,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,4.71
+2026-12-04,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,4.63
+2026-12-11,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,4.76
 2020-12-24,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,12.68
 2021-01-01,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,15.04
 2021-01-08,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,20.32
@@ -11908,11 +11866,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,-10.15
 2026-11-06,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,-2.43
 2026-11-13,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,-0.56
-2020-11-27,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.72
-2020-12-04,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.65
-2020-12-11,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.44
-2020-12-18,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.82
-2020-12-24,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,12.08
+2026-11-20,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,0.53
+2026-11-27,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,-0.89
+2026-12-04,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,-1.12
+2026-12-11,120716,UTI Nifty 50 Index Fund - Growth Option - Direct,0.57
 2021-01-01,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.76
 2021-01-08,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.72
 2021-01-15,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,11.34
@@ -12220,11 +12177,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.09
 2026-11-06,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.83
 2026-11-13,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.62
-2020-11-20,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,26.73
-2020-11-27,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,28.96
-2020-12-04,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,31.11
-2020-12-11,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,32.58
-2020-12-18,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,33.76
+2026-11-20,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.62
+2026-11-27,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.26
+2026-12-04,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.18
+2026-12-11,120754,ICICI Prudential Short Term Fund - Direct Plan - Growth,5.27
 2020-12-24,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,32.38
 2021-01-01,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,33.02
 2021-01-08,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,35.43
@@ -12532,12 +12488,11 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-23,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,-4.54
 2026-10-30,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,-6.4
 2026-11-06,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,-0.9
-2026-11-12,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,1.05
-2020-11-20,125497,SBI Small Cap Fund - Direct Plan - Growth,22.24
-2020-11-27,125497,SBI Small Cap Fund - Direct Plan - Growth,26.21
-2020-12-04,125497,SBI Small Cap Fund - Direct Plan - Growth,29.63
-2020-12-11,125497,SBI Small Cap Fund - Direct Plan - Growth,32.96
-2020-12-18,125497,SBI Small Cap Fund - Direct Plan - Growth,34.47
+2026-11-13,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,0.51
+2026-11-20,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,1.55
+2026-11-27,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,1.64
+2026-12-04,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,1.44
+2026-12-11,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,2.55
 2020-12-24,125497,SBI Small Cap Fund - Direct Plan - Growth,32.26
 2021-01-01,125497,SBI Small Cap Fund - Direct Plan - Growth,36.62
 2021-01-08,125497,SBI Small Cap Fund - Direct Plan - Growth,42.73
@@ -12846,11 +12801,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,125497,SBI Small Cap Fund - Direct Plan - Growth,-1.32
 2026-11-06,125497,SBI Small Cap Fund - Direct Plan - Growth,4.27
 2026-11-13,125497,SBI Small Cap Fund - Direct Plan - Growth,6.93
-2020-11-20,130503,HDFC Small Cap Fund - Direct Plan - Growth,8.8
-2020-11-27,130503,HDFC Small Cap Fund - Direct Plan - Growth,12.14
-2020-12-04,130503,HDFC Small Cap Fund - Direct Plan - Growth,15.36
-2020-12-11,130503,HDFC Small Cap Fund - Direct Plan - Growth,19.31
-2020-12-18,130503,HDFC Small Cap Fund - Direct Plan - Growth,20.12
+2026-11-20,125497,SBI Small Cap Fund - Direct Plan - Growth,7.11
+2026-11-27,125497,SBI Small Cap Fund - Direct Plan - Growth,7.41
+2026-12-04,125497,SBI Small Cap Fund - Direct Plan - Growth,9.08
+2026-12-11,125497,SBI Small Cap Fund - Direct Plan - Growth,11.22
 2020-12-24,130503,HDFC Small Cap Fund - Direct Plan - Growth,20.17
 2021-01-01,130503,HDFC Small Cap Fund - Direct Plan - Growth,22.37
 2021-01-08,130503,HDFC Small Cap Fund - Direct Plan - Growth,25.47
@@ -13159,11 +13113,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,130503,HDFC Small Cap Fund - Direct Plan - Growth,-8.52
 2026-11-06,130503,HDFC Small Cap Fund - Direct Plan - Growth,-7.69
 2026-11-13,130503,HDFC Small Cap Fund - Direct Plan - Growth,-3.52
-2020-11-20,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,11.79
-2020-11-27,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,13.0
-2020-12-04,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,15.23
-2020-12-11,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,16.77
-2020-12-18,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,17.31
+2026-11-20,130503,HDFC Small Cap Fund - Direct Plan - Growth,-3.9
+2026-11-27,130503,HDFC Small Cap Fund - Direct Plan - Growth,-4.23
+2026-12-04,130503,HDFC Small Cap Fund - Direct Plan - Growth,-2.99
+2026-12-11,130503,HDFC Small Cap Fund - Direct Plan - Growth,-2.3
 2020-12-24,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,15.64
 2021-01-01,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,17.48
 2021-01-08,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,21.98
@@ -13472,11 +13425,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,-2.29
 2026-11-06,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,2.41
 2026-11-13,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,5.38
-2020-11-20,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,16.51
-2020-11-27,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,17.19
-2020-12-04,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,19.22
-2020-12-11,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,22.34
-2020-12-18,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,22.49
+2026-11-20,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,5.83
+2026-11-27,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,5.03
+2026-12-04,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,5.08
+2026-12-11,133035,Kotak Aggressive Hybrid Fund - Direct Plan - Growth,7.42
 2020-12-24,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,21.18
 2021-01-01,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,23.59
 2021-01-08,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,29.18
@@ -13785,6 +13737,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,-6.4
 2026-11-06,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,-0.46
 2026-11-13,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,2.53
+2026-11-20,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,2.96
+2026-11-27,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,2.76
+2026-12-04,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,2.96
+2026-12-11,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,4.66
 2021-03-05,147946,Bandhan Small Cap Fund - Direct Plan - Growth,70.82
 2021-03-12,147946,Bandhan Small Cap Fund - Direct Plan - Growth,71.83
 2021-03-19,147946,Bandhan Small Cap Fund - Direct Plan - Growth,75.4
@@ -14083,6 +14039,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,147946,Bandhan Small Cap Fund - Direct Plan - Growth,0.99
 2026-11-06,147946,Bandhan Small Cap Fund - Direct Plan - Growth,6.52
 2026-11-13,147946,Bandhan Small Cap Fund - Direct Plan - Growth,9.26
+2026-11-20,147946,Bandhan Small Cap Fund - Direct Plan - Growth,8.99
+2026-11-27,147946,Bandhan Small Cap Fund - Direct Plan - Growth,8.89
+2026-12-04,147946,Bandhan Small Cap Fund - Direct Plan - Growth,10.23
+2026-12-11,147946,Bandhan Small Cap Fund - Direct Plan - Growth,13.09
 2022-09-16,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,6.01
 2022-09-23,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,4.33
 2022-09-30,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,3.15
@@ -14301,6 +14261,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,-3.12
 2026-11-06,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,1.33
 2026-11-13,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,1.19
+2026-11-20,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,1.71
+2026-11-27,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,0.79
+2026-12-04,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,1.45
+2026-12-11,149134,SBI Balanced Advantage Fund - Direct Plan - Growth,3.18
 2022-10-14,149185,Kotak Multi Cap Fund - Direct Plan - Growth,3.73
 2022-10-21,149185,Kotak Multi Cap Fund - Direct Plan - Growth,5.51
 2022-10-28,149185,Kotak Multi Cap Fund - Direct Plan - Growth,7.77
@@ -14515,6 +14479,10 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-30,149185,Kotak Multi Cap Fund - Direct Plan - Growth,-3.93
 2026-11-06,149185,Kotak Multi Cap Fund - Direct Plan - Growth,1.15
 2026-11-13,149185,Kotak Multi Cap Fund - Direct Plan - Growth,5.17
+2026-11-20,149185,Kotak Multi Cap Fund - Direct Plan - Growth,5.47
+2026-11-27,149185,Kotak Multi Cap Fund - Direct Plan - Growth,3.96
+2026-12-04,149185,Kotak Multi Cap Fund - Direct Plan - Growth,3.39
+2026-12-11,149185,Kotak Multi Cap Fund - Direct Plan - Growth,5.81
 2023-03-24,149882,SBI MultiCap Fund - Direct Plan - Growth,-1.83
 2023-03-31,149882,SBI MultiCap Fund - Direct Plan - Growth,-0.64
 2023-04-06,149882,SBI MultiCap Fund - Direct Plan - Growth,-0.32
@@ -14706,3 +14674,7 @@ date,scheme_code,fund_name,rolling_1y_return_pct
 2026-10-31,149882,SBI MultiCap Fund - Direct Plan - Growth,-6.77
 2026-11-06,149882,SBI MultiCap Fund - Direct Plan - Growth,0.23
 2026-11-13,149882,SBI MultiCap Fund - Direct Plan - Growth,0.52
+2026-11-20,149882,SBI MultiCap Fund - Direct Plan - Growth,1.74
+2026-11-27,149882,SBI MultiCap Fund - Direct Plan - Growth,2.05
+2026-12-04,149882,SBI MultiCap Fund - Direct Plan - Growth,3.89
+2026-12-11,149882,SBI MultiCap Fund - Direct Plan - Growth,6.51
