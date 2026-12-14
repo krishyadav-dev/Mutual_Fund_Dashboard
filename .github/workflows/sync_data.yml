@@ -58,6 +58,7 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           gh issue create \
             --title "Workflow failed: ${{ github.workflow }} (#${{ github.run_number }})" \
